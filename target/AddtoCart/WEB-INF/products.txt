@@ -1,0 +1,6 @@
+8601|Blueberry Muffin|14.95
+pf01|Apple Pie|12.95
+pf02|Mango Pie|14.95
+jr01|Chocolate Cake|14.95
+jk01|Strawberry Shortcake|15.39
+kk03|Salted Caramel Cupcake|5.99

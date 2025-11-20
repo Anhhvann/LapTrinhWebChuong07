@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang = "vi">
 <head>
     <meta charset="utf-8">
     <title>VannAnhh's shop</title>
@@ -7,7 +7,7 @@
 </head>
 <body>
 
-<h1>Chọn sản phẩm bạn muốn</h1>
+<h1>Cake shop</h1>
 <table>
     <tr>
         <th>Description</th>
@@ -15,7 +15,7 @@
         <th>&nbsp;</th>
     </tr>
     <tr>
-        <td>True Life Songs and Pictures</td>
+        <td>Blueberry Muffin</td>
         <td class="right">$14.95</td>
         <td><form action="cart" method="post">
             <input type="hidden" name="productCode" value="8601">
@@ -53,6 +53,14 @@
             <input type="hidden" name="productCode" value="jk01">
             <input type="submit" value="Add to Cart">
         </form> </td>
+    </tr>
+    <tr>
+        <td>Salted Caramel Cupcake</td>
+        <td class = 'right' >$5.99</td>
+        <td><form action="cart" method = "post" >
+            <input type = "hidden" name = "productCode" value="kk03">
+            <input type = "submit" value = "Add to Cart">
+        </form></td>
     </tr>
 </table>
 
